@@ -1,6 +1,6 @@
 //Para Dinaida
 // Escribe el código de país y el número, sin +, espacios ni guiones.
-const WHATSAPP_NUMBER = "18093012019";
+const WHATSAPP_NUMBER = "18298781745";
 
 const whatsappFloat = document.getElementById("whatsappFloat");
 const menuToggle = document.getElementById("menuToggle");
